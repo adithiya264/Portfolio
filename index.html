@@ -1,0 +1,322 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Adithiya Ramanan AM</title>
+<meta name="claude:search" content="Personal portfolio page of a first-year engineering student who plays cricket and basketball. Has an about section, education, sports, skills, a matrices project on traffic signal timing and a contact number. Sporty look with tall condensed jersey-style headings. Also called a student portfolio or personal website.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: one-page team sheet. A huge jersey-type name beside a portrait, then ruled sections for about, sports, skills, project and contact. */
+:root {
+  --bg: #EDEFEA;
+  --surface: #E1E6DE;
+  --ink: #0F1F1A;
+  --muted: #4A5B54;
+  --line: #C3CBC2;
+  --ball: #B3261E;
+  --court: #D9680F;
+  --go: #1E8E4E;
+  --font-display: "Big Shoulders Display", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0D1412; --surface: #16211D; --ink: #ECF1EC; --muted: #9DB0A7; --line: #293933;
+    --ball: #F0605A; --court: #F2994A; --go: #4CC47F;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0D1412; --surface: #16211D; --ink: #ECF1EC; --muted: #9DB0A7; --line: #293933;
+  --ball: #F0605A; --court: #F2994A; --go: #4CC47F;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  padding-block: 20px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 1040px; margin-inline: auto; }
+a { color: inherit; }
+p { margin: 0 0 14px; max-width: 64ch; }
+
+nav {
+  display: flex; flex-wrap: wrap; gap: 8px 22px;
+  padding-block: 4px 30px;
+  font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase;
+}
+nav a { text-decoration: none; padding-block: 4px; border-bottom: 2px solid transparent; }
+nav a:hover, nav a:focus-visible { border-bottom-color: var(--ball); outline: none; }
+
+.hero { display: grid; gap: 32px; align-items: end; padding-bottom: 44px; }
+@media (min-width: 760px) {
+  .hero { grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: 48px; }
+}
+.hero-text { min-width: 0; }
+.eyebrow {
+  margin: 0 0 14px;
+  font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted);
+}
+h1 {
+  margin: 0;
+  font-family: var(--font-display); font-weight: 900; text-transform: uppercase;
+  font-size: clamp(3.6rem, 19vw, 7.5rem); line-height: 0.88; letter-spacing: 0.005em;
+}
+h1 span { display: block; }
+h1 .am { color: var(--ball); }
+.roles {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
+  margin: 20px 0 26px;
+  font-family: var(--font-display); font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em;
+  font-size: clamp(1.4rem, 6vw, 2rem);
+}
+.dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+.dot.ball { background: var(--ball); }
+.dot.court { background: var(--court); }
+
+.board { margin: 0; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); }
+.board > div {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
+  padding: 10px 0; border-bottom: 1px solid var(--line);
+}
+.board > div:last-child { border-bottom: 0; }
+.board dt { font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.board dd { margin: 0; text-align: right; font-family: var(--font-display); font-weight: 800; font-size: 1.35rem; line-height: 1.1; text-transform: uppercase; }
+
+.photo { margin: 0; min-width: 0; }
+.photo img {
+  display: block; width: 100%; max-width: 440px; aspect-ratio: 2 / 3; object-fit: cover;
+  border: 2px solid var(--ink); background: var(--surface);
+}
+.photo figcaption {
+  margin-top: 10px;
+  font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);
+}
+
+section { border-top: 2px solid var(--ink); padding-block: 36px 40px; scroll-margin-top: 12px; }
+h2 {
+  margin: 0 0 20px;
+  font-family: var(--font-display); font-weight: 900; text-transform: uppercase;
+  font-size: clamp(2.2rem, 9vw, 3.4rem); line-height: 0.95; text-wrap: balance;
+}
+h3 {
+  margin: 0 0 8px;
+  font-family: var(--font-display); font-weight: 800; text-transform: uppercase;
+  font-size: 1.6rem; line-height: 1.05;
+}
+
+.edu {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 24px;
+  border: 2px solid var(--ink); padding: 18px; margin-bottom: 16px;
+}
+.edu h3, .edu p { margin: 0; }
+.when { font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+
+.sports { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 20px; }
+.sport { border: 2px solid var(--ink); padding: 20px; min-width: 0; display: grid; gap: 4px; align-content: start; }
+.sport svg { display: block; margin-bottom: 8px; }
+.sport p { margin: 0 0 6px; }
+
+.tags { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.tags li {
+  font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.06em; text-transform: uppercase;
+  border: 1.5px solid var(--line); padding: 4px 9px;
+}
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 28px; }
+.skills > div { min-width: 0; }
+
+.project { display: grid; gap: 28px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) {
+  .project { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); align-items: start; gap: 44px; }
+}
+.project > div { min-width: 0; }
+ol.steps { margin: 18px 0; padding: 0; list-style: none; display: grid; gap: 12px; counter-reset: s; }
+ol.steps li { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; align-items: start; counter-increment: s; }
+ol.steps li::before {
+  content: counter(s);
+  width: 34px; height: 34px; display: grid; place-items: center;
+  background: var(--ink); color: var(--bg);
+  font-family: var(--font-display); font-weight: 900; font-size: 1.3rem; line-height: 1;
+}
+.note { font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.04em; color: var(--muted); }
+.junction { margin: 0; min-width: 0; }
+.junction svg { display: block; width: 100%; max-width: 340px; height: auto; }
+.junction figcaption { margin-top: 10px; font-size: 0.88rem; color: var(--muted); max-width: 34ch; }
+.road { fill: var(--ink); }
+.lane { stroke: var(--bg); stroke-width: 2; stroke-dasharray: 8 6; fill: none; }
+.arm { fill: var(--bg); font-family: var(--font-display); font-weight: 900; font-size: 20px; text-anchor: middle; }
+.lamp { fill: var(--go); stroke: var(--bg); stroke-width: 2; }
+
+.phone { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 6px; }
+.num { font-family: var(--font-display); font-weight: 900; font-size: clamp(2.4rem, 11vw, 4rem); line-height: 1; letter-spacing: 0.02em; }
+button {
+  font-family: var(--font-mono); font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase;
+  background: var(--ink); color: var(--bg); border: 0; border-radius: 0; padding: 12px 18px; cursor: pointer;
+}
+button:hover { background: var(--ball); color: var(--bg); }
+button:focus-visible { outline: 3px solid var(--court); outline-offset: 3px; }
+.msg { min-height: 1.6em; margin: 10px 0 0; font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); }
+
+footer {
+  border-top: 2px solid var(--ink); padding-block: 18px 8px;
+  font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);
+}
+</style>
+
+<div class="wrap">
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#sports">Sports</a>
+    <a href="#skills">Skills</a>
+    <a href="#project">Project</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Student portfolio</p>
+      <h1><span>Adithiya</span><span>Ramanan</span><span class="am">AM</span></h1>
+      <div class="roles">
+        <span class="dot ball" aria-hidden="true"></span>Cricketer
+        <span class="dot court" aria-hidden="true"></span>Basketballer
+      </div>
+      <dl class="board">
+        <div><dt>Plays</dt><dd>Cricket + Basketball</dd></div>
+        <div><dt>Studying</dt><dd>Engineering, Sem 1</dd></div>
+        <div><dt>University</dt><dd>Jain University</dd></div>
+      </dl>
+    </div>
+    <figure class="photo">
+      <img src="adithiya.jpg" alt="Adithiya Ramanan AM standing against a wall in a black t-shirt" width="720" height="1080">
+      <figcaption>Adithiya Ramanan AM · 1st year</figcaption>
+    </figure>
+  </header>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p>I am Adithiya Ramanan AM, a first-year engineering student at Jain University. Outside class I play cricket and basketball.</p>
+    <p>Both games taught me to work with a team, stay calm under pressure and keep showing up for practice. In class I am learning matrices and linear algebra, and I like using them on real problems, like timing the signals at a road junction.</p>
+    <div class="edu">
+      <h3>Jain University</h3>
+      <p>Engineering, 1st year (Semester 1)</p>
+      <span class="when">2026 – present</span>
+    </div>
+    <p>Current focus: matrices and linear algebra, with a class project on traffic signal timing.</p>
+  </section>
+
+  <section id="sports">
+    <h2>On the field and court</h2>
+    <div class="sports">
+      <article class="sport">
+        <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" fill="var(--ball)"/>
+          <path d="M10 11c8 6 8 20 0 26M38 11c-8 6-8 20 0 26" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="3 3" stroke-linecap="round"/>
+        </svg>
+        <h3>Cricket</h3>
+        <p>I play cricket regularly. The game rewards patience, reading the situation and staying calm when the match turns.</p>
+        <ul class="tags"><li>Patience</li><li>Focus</li><li>Team play</li></ul>
+      </article>
+      <article class="sport">
+        <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" fill="var(--court)"/>
+          <g fill="none" stroke="#1a1209" stroke-width="2"><path d="M3 24h42M24 3v42"/><path d="M8 9c9 6 9 24 0 30M40 9c-9 6-9 24 0 30"/></g>
+        </svg>
+        <h3>Basketball</h3>
+        <p>I play basketball regularly. It is fast, so it trains quick passing, quick decisions and constant talk with teammates.</p>
+        <ul class="tags"><li>Speed</li><li>Passing</li><li>Communication</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div>
+        <h3>From sport</h3>
+        <ul class="tags"><li>Teamwork</li><li>Discipline</li><li>Quick decisions</li><li>Handling pressure</li></ul>
+      </div>
+      <div>
+        <h3>In class</h3>
+        <ul class="tags"><li>Matrices</li><li>Linear algebra</li><li>Problem solving</li><li>Presenting</li><li>Report writing</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="project">
+    <h2>Project</h2>
+    <div class="project">
+      <div>
+        <h3>Traffic junction signal timing</h3>
+        <p>A class project on a four-way junction. Detector readings from the North, South, East and West arms become a system of linear equations. Matrices solve it, and the answer decides how much green time each arm gets, based on its demand.</p>
+        <ol class="steps">
+          <li>Write each detector reading as a linear equation.</li>
+          <li>Put the equations in matrix form and use the rank to check the system can be solved.</li>
+          <li>Use row elimination to solve for the traffic on each arm.</li>
+          <li>Share the green time between North, South, East and West by demand.</li>
+        </ol>
+        <p class="note">Presented as the opening speaker at the class seminar, December 2026.</p>
+      </div>
+      <figure class="junction">
+        <svg viewBox="0 0 320 320" role="img" aria-label="Four-way junction with arms marked North, South, East and West, each with a green signal">
+          <rect class="road" x="120" y="0" width="80" height="320"/>
+          <rect class="road" x="0" y="120" width="320" height="80"/>
+          <path class="lane" d="M160 0V120M160 200V320M0 160H120M200 160H320"/>
+          <circle class="lamp" cx="140" cy="106" r="7"/>
+          <circle class="lamp" cx="180" cy="214" r="7"/>
+          <circle class="lamp" cx="106" cy="180" r="7"/>
+          <circle class="lamp" cx="214" cy="140" r="7"/>
+          <text class="arm" x="160" y="28">N</text>
+          <text class="arm" x="160" y="310">S</text>
+          <text class="arm" x="20" y="167">W</text>
+          <text class="arm" x="300" y="167">E</text>
+        </svg>
+        <figcaption>Four arms share one signal cycle. Each arm's green time follows its demand.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Call or message me on this number.</p>
+    <div class="phone">
+      <span id="num" class="num">96552 23265</span>
+      <button id="copy" type="button">Copy number</button>
+    </div>
+    <p id="copy-msg" class="msg" aria-live="polite"></p>
+  </section>
+
+  <footer>Adithiya Ramanan AM · Jain University · 1st year</footer>
+</div>
+
+<script>
+(function () {
+  var btn = document.getElementById('copy');
+  var num = document.getElementById('num');
+  var msg = document.getElementById('copy-msg');
+  function selectNumber() {
+    try {
+      var r = document.createRange(); r.selectNodeContents(num);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    } catch (e) {}
+  }
+  btn.addEventListener('click', function () {
+    function ok() { msg.textContent = 'Number copied.'; }
+    function fail() { selectNumber(); msg.textContent = 'Number selected. Press and hold to copy.'; }
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText('9655223265').then(ok, fail);
+      } else { fail(); }
+    } catch (e) { fail(); }
+  });
+})();
+</script>
+
+</body></html>
